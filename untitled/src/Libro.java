@@ -2,6 +2,10 @@ public class Libro {
     private String titulo;
     private String autor;
 
+    private boolean disponible = true;
+
+    public boolean isDisponible() { return disponible; }
+    public void setDisponible(boolean disponible) { this.disponible = disponible; }
     public Libro(String titulo, String autor) {
         this.titulo = titulo;
         this.autor = autor;
