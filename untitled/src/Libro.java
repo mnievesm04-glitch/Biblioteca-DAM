@@ -1,6 +1,19 @@
 public class Libro {
-    private String titulo, autor;
-    public Libro(String t, String a) { this.titulo = t; this.autor = a; }
+    private String titulo;
+    private String autor;
+
+    public Libro(String titulo, String autor) {
+        this.titulo = titulo;
+        this.autor = autor;
+    }
+
+
+    public String getTitulo() {
+        return titulo;
+    }
+
     @Override
-    public String toString() { return titulo + " de " + autor; }
+    public String toString() {
+        return "Libro: " + titulo + " | Autor: " + autor;
+    }
 }
