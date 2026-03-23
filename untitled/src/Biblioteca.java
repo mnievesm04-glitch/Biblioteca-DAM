@@ -24,4 +24,20 @@ public class Biblioteca {
             System.out.println((i + 1) + ". " + libros[i].toString());
         }
     }
+
+    public void prestarLibro(String titulo) {
+        for (int i = 0; i < total; i++) {
+            if (libros[i].getTitulo().equalsIgnoreCase(titulo)) {
+                if (libros[i].isDisponible()) {
+                    libros[i].setDisponible(false);
+                    System.out.println(">>> Has retirado: " + titulo);
+                } else {
+                    System.out.println(">>> El libro ya está prestado.");
+                }
+                return;
+            }
+        }
+        System.out.println(">>> Libro no encontrado.");
+    }
+
 }
