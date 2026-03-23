@@ -18,8 +18,10 @@ public class Biblioteca {
 
     // Acción: "Añade el metodo mostrarLibros()"
     public void mostrarLibros() {
+        // Recorremos el array usando un bucle for hasta el contador 'total'
         for (int i = 0; i < total; i++) {
-            System.out.println(libros[i].toString());
+            // Imprimimos la posición y el objeto libro (usando su toString)
+            System.out.println((i + 1) + ". " + libros[i].toString());
         }
     }
 }
